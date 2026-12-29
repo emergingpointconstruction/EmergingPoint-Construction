@@ -214,8 +214,13 @@ nav a:hover {
     const text=encodeURIComponent('Hello EmergingPoint Construction.\n\nName: '+name+'\n\nService: '+service+'\n\nLocation: '+location+'\n\nPhone / WhatsApp: '+phone+'\n\nProject details: '+message+'\n\nBudget: '+(budget || 'Not provided'));
     window.open('https://wa.me/263788788411?text='+text,'_blank');">
 
-    <input id="quote-name" type="text" placeholder="Your Name" required
-      style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;">
+    <label for="quote-name"
+  style="display:block;font-weight:700;color:#0b2d5c;margin-top:12px;">
+  Your Name
+</label>
+
+<input id="quote-name" type="text" placeholder="Enter your full name" required
+  style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;">
 
     <input id="quote-phone" type="tel" placeholder="Phone / WhatsApp Number"
       required style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;">
