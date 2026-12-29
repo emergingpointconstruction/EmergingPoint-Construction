@@ -230,7 +230,12 @@ nav a:hover {
 <input id="quote-phone" type="tel" placeholder="Enter your contact number"
   required style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;">
 
-    <select id="quote-service" required
+    <label for="quote-service"
+  style="display:block;font-weight:700;color:#0b2d5c;margin-top:12px;">
+  Service Required
+</label>
+
+<select id="quote-service" required
   style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;background:#fff;color:#333;">
 
   <option value="" selected disabled>Select a Service</option>
@@ -240,7 +245,7 @@ nav a:hover {
   <option value="Cost Estimation & Bill of Quantities (BOQ)">Cost Estimation & Bill of Quantities (BOQ)</option>
   <option value="Renovations & Improvements">Renovations & Improvements</option>
   <option value="Other">Other</option>
-  </select>
+</select>
    <input id="quote-location" type="text" placeholder="Project Location"
       required style="width:100%;padding:12px;margin:6px 0;box-sizing:border-box;">
 
