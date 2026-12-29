@@ -273,13 +273,19 @@
 
 @media(max-width:800px) {
   .work-gallery {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
 
   .work-gallery img {
-    height: 240px;
+    height: 150px;
   }
-    }
+
+  .work-gallery figcaption {
+    padding: 10px 5px;
+    font-size: 13px;
+  }
+}
     .contact { background:var(--navy); color:white; text-align:center; }
     .contact h2 { font-size:38px; margin-bottom:10px; }
     .contact p { color:#dce6f5; margin-bottom:25px; }
