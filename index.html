@@ -486,6 +486,83 @@
     width: 100%;
   }
   }
+/* EPC Services Slideshow */
+
+.services-showcase {
+  text-align: center;
+}
+
+.service-slider {
+  max-width: 520px;
+  margin: 25px auto;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+.service-slide {
+  display: none;
+  padding: 15px;
+}
+
+.service-slide.active {
+  display: block;
+}
+
+.service-slide img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.service-slide h3 {
+  color: #0b2d5c;
+  margin: 16px 0 8px;
+}
+
+.service-slide p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.service-slider-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin: 15px 0 22px;
+}
+
+.service-slider-controls button {
+  background: #0b2d5c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+#service-counter {
+  color: #0b2d5c;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .service-slider {
+    max-width: 100%;
+  }
+
+  .service-slide img {
+    height: 190px;
+  }
+    }
   </style>
 <link rel="icon" type="image/png" href="/epc-logo.png">
 </head>
