@@ -228,8 +228,18 @@
 }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:Arial,Helvetica,sans-serif; color:var(--dark); line-height:1.6; background:white; }
-    nav { position:sticky; top:0; z-index:10; background:white; border-bottom:1px solid #e5e7eb; display:flex; justify-content:space-between; align-items:center; padding:12px 6%; }
-    nav img { width:155px; max-height:65px; object-fit:contain; }
+    nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 12px 3%;
+    }
+  nav img { width:155px; max-height:65px; object-fit:contain; }
     .nav-brand {
   display: flex;
   align-items: center;
