@@ -1362,5 +1362,21 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+<script>
+(function () {
+  const greeting = document.getElementById("epc-greeting");
+  if (!greeting) return;
+
+  const hour = new Date().getHours();
+
+  if (hour >= 5 && hour < 12) {
+    greeting.textContent = "Good Morning!";
+  } else if (hour >= 12 && hour < 17) {
+    greeting.textContent = "Good Afternoon!";
+  } else {
+    greeting.textContent = "Good Evening!";
+  }
+})();
+</script>
 </body>
 </html>
