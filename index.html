@@ -104,18 +104,56 @@
 }
 
 #intro-animation img {
+#intro-animation .intro-content {
   position: relative;
   z-index: 2;
+  text-align: center;
+  width: 90%;
+  max-width: 420px;
+  padding: 25px;
+  animation: epcContentArrival 1.2s ease-out 0.4s both;
+}
+
+#intro-animation img {
   display: block;
-  width: min(88%, 600px);
-  max-height: 80vh;
+  width: min(65%, 230px);
+  max-height: 180px;
   height: auto;
   object-fit: contain;
-  opacity: 0;
-  transform: scale(0.45);
-  filter: none;
-  animation: epcLogoArrival 2.2s
-    cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+  margin: 0 auto 18px;
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+#epc-greeting {
+  color: #0b2d5c;
+  font-size: clamp(27px, 6vw, 38px);
+  margin-bottom: 5px;
+}
+
+#intro-animation .intro-content p {
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+#intro-animation .intro-content span {
+  color: #f57c00;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+@keyframes epcContentArrival {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes epcLightBurst {
